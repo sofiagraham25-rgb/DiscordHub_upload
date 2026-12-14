@@ -1,0 +1,16 @@
+name: DiscordHub
+options:
+  deploymentTarget:
+    iOS: '16.0'
+targets:
+  DiscordHub:
+    type: application
+    platform: iOS
+    sources: [DiscordHub.swift]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.discordhub.personal
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Discord Hub
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        SWIFT_VERSION: '5.0'

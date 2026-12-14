@@ -1,0 +1,3 @@
+Discord Hub — iOS source project (not an IPA yet).
+Upload all files, including .github/workflows/ipa.yml, to a GitHub repository. In Actions choose Build unsigned IPA > Run workflow. Download the artifact ZIP and extract DiscordHub.ipa. Import that IPA into SideStore to sign and install with your account. Alternatively on a Mac install Xcode and XcodeGen, run xcodegen generate and open DiscordHub.xcodeproj.
+This project has not been compiled or tested on iOS in this Linux environment. Discord features open official services; radio bots are a directory, not hosted bots. Muse requires a verified official HTTPS URL entered in Settings. Radio requires a playable HTTPS stream. Wallpaper is local to the app. No account credentials are collected.
